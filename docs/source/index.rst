@@ -1,5 +1,11 @@
 Welcome to Workhelio's documentation!
-===================================
+=====================================
+
+.. important::
+
+   These pages document an earlier Workhelio analytics product and are no longer maintained.
+   Workhelio now helps small businesses in Austin put AI to work.
+   Visit `workhelio.com <https://workhelio.com/>`_.
 
 **Workhelio** (/Work'helio/) uncovers insights from your data with 
 AI chatbots and rich data visualizations.
@@ -7,10 +13,6 @@ It is a suite of business analytics tools that enable users to *visualize* data,
 
 Check out the :doc:`usage` section for further information, including
 how to :ref:`installation` the project.
-
-.. note::
-
-   This project is under active development.
 
 Contents
 --------
