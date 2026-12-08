@@ -1,0 +1,6 @@
+{% extends "!layout.html" %}
+{%- block extrahead %}
+  {{ super() }}
+  {#- These docs cover an earlier Workhelio product. Keep them out of search results. #}
+  <meta name="robots" content="noindex, follow">
+{%- endblock %}
